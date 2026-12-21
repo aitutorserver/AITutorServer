@@ -359,12 +359,7 @@ function checkHeartbeats(~, ~)
         if elapsed > timeoutMinutes
             fprintf('[%s] Client %s timed out.\n', datestr(now, 'yyyy-mm-dd HH:MM:SS'), clientID);
             cleanupClient(clientID);
-            keysToRemove = sessionContextMap.keys;
-            for i = 1:numel(keysToRemove)
-                if endsWith(keysToRemove{i}, "_" + strtok(clientID, '_'))
-                    remove(sessionContextMap, keysToRemove{i});
-                end
-            end
+           
         end
     end
 end
