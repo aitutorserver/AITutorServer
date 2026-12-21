@@ -47,3 +47,18 @@ vii.	buildPrompt.m            		Combines the rules with the conversation so far.
 viii.	analyzeMsgLength.m       	Determines how long a reply should be.
 ix.	deleteServer.m           		Frees the ports after you stop the server.
 
+Client (student app)
+Students use the client to chat with the tutor. It runs in MATLAB or on MATLAB Web App Server and connects to `multiClientServer`.
+Client files - Keep these three files in the same folder:
+AITutor.m – MATLAB App
+matlab_ai_tutor.html - The chat page shown inside the app
+matlab_ai_tutor.js`- Javascript file
+Set the server address
+Open AITutor.m and, near the top, set the address and port of the computer running multiClientServer
+ServerIP char = 'enter-server-ip-here'
+MainPort double = 10
+MainPort must match portFirst in the server's `portFirst.env`.
+Try it in MATLAB
+1. Start multiClientServer on the server computer.
+2. In MATLAB, go to the folder with the three client files.
+3. Run AITutor
