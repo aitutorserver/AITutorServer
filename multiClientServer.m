@@ -95,7 +95,7 @@ function multiClientServer()
         fid = fopen(userLogFile, 'a');
         if fid > 0
             ts = datestr(now, 'yyyy-mm-dd HH:MM:SS');
-            fprintf(fid, '[%s] User: %s\nPrompt: %s\nResponse: %s\n%s\n', ts, username, prompt, response);
+            fprintf(fid, '[%s] User: %s\nPrompt: %s\nResponse: %s\n\n', ts, username, prompt, response);
             fclose(fid);
         else
             warning('Failed to open user session log file for appending.');
@@ -361,7 +361,7 @@ function checkHeartbeats(~, ~)
             cleanupClient(clientID);
             keysToRemove = sessionContextMap.keys;
             for i = 1:numel(keysToRemove)
-                if contains(keysToRemove{i}, clientID)
+                if endsWith(keysToRemove{i}, "_" + strtok(clientID, '_'))
                     remove(sessionContextMap, keysToRemove{i});
                 end
             end
