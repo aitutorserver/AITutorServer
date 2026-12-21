@@ -46,4 +46,4 @@ vi.	buildSystemPrompt.m      	The tutor's rules (hints, not answers). Edit this 
 vii.	buildPrompt.m            		Combines the rules with the conversation so far.
 viii.	analyzeMsgLength.m       	Determines how long a reply should be.
 ix.	deleteServer.m           		Frees the ports after you stop the server.
-<img width="468" height="646" alt="image" src="https://github.com/user-attachments/assets/6eed8ad2-97f8-4d28-ae5e-aa6293fcad3d" />
+
