@@ -1,5 +1,5 @@
 A Windows computer running MATLAB is sued as an AI tutor server. Students type MATLAB questions into a web page, and the server answers like a patient tutor by giving hints and asks questions instead of handing out answers. When a student has understood a topic, it suggests chapters and slides from your own course files.
-NOTE: This package is only the server. Students also need the separate web page (the "client") that connects to it. 
+NOTE: This package includes both the server and the client (the student app). See the Client section below.
 You would need:
 •	A Windows computer that stays on while students use the tutor.
 •	MATLAB, version R2023a or newer.
